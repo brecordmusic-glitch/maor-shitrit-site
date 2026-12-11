@@ -57,15 +57,21 @@ a:focus-visible,label:focus-visible,button:focus-visible,.flip-toggle:focus-visi
 .skip-link{position:absolute;inset-inline-start:16px;top:-60px;z-index:50;background:#E2B25A;color:#0B0B0C;padding:10px 16px;border-radius:4px;font:600 14px Heebo,Inter,sans-serif}
 .skip-link:focus{top:16px;color:#0B0B0C}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.site{position:relative;isolation:isolate;background:transparent!important}
+.site::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(60% 45% at 12% -5%,rgba(226,178,90,.14),rgba(226,178,90,0) 60%),radial-gradient(45% 40% at 100% 100%,rgba(226,178,90,.07),rgba(226,178,90,0) 60%),linear-gradient(155deg,#17130D 0%,#0F1011 40%,#0B0C0D 75%,#0E1012 100%)}
+.site::after{content:"";position:fixed;right:-520px;bottom:-520px;width:1040px;height:1040px;z-index:-1;pointer-events:none;border-radius:50%;background:repeating-radial-gradient(circle,rgba(226,178,90,0) 0 79px,rgba(226,178,90,.08) 79px 80px)}
+.brand{display:flex;align-items:center;gap:.75em;text-decoration:none}
+.brand .mark{display:block;width:auto;height:clamp(38px,3.6vw,54px);flex-shrink:0}
+.foot-mark{display:block;width:22px;height:22px;opacity:.9}
 </style>
 </head>
 <body>
-<div dir="rtl" style="background: #0B0B0C; color: #F5F5F4; font-family: Heebo, sans-serif; min-height: 100vh">
+<div dir="rtl" class="site" style="color: #F5F5F4; font-family: Heebo, sans-serif; min-height: 100vh">
 
 <a class="skip-link" href="#main">דילוג לתוכן</a>
 <div class="topband" style="background: linear-gradient(to bottom, rgba(255, 255, 255, .045), rgba(255, 255, 255, 0))">
 <header style="max-width: 1280px; margin: 0 auto; padding: 40px 32px 32px; display: flex; flex-direction: row; align-items: center; justify-content: space-between; gap: 32px">
-<a href="./" dir="ltr" style="text-decoration: none"><h1 style="display: inline-grid; row-gap: .3em; font-size: clamp(20px, 2.3vw, 32px); margin: 0"><img src="../assets/maor-shitrit-name.png" alt="Maor Shitrit" style="display: block; height: 1em; width: auto"><svg aria-hidden="true" viewBox="0 0 990 22" preserveAspectRatio="none" style="display: block; width: 0; min-width: 100%; height: auto; overflow: visible"><text x="0" y="20" textLength="990" lengthAdjust="spacing" font-family="Montserrat, sans-serif" font-weight="500" font-size="22" fill="#D9D9DC">PRODUCER · SONGWRITER · MIXING ENGINEER</text></svg></h1></a>
+<a class="brand" href="./" dir="ltr"><svg class="mark" viewBox="0 0 100 100" fill="none" aria-hidden="true"><circle cx="50" cy="50" r="46" stroke="#E2B25A" stroke-width="3.5"/><path d="M24 66 L37 34 L50 58 L63 34 L76 66" stroke="#F5F5F4" stroke-width="5.5"/><circle cx="50" cy="73" r="5" fill="#E2B25A"/></svg><h1 style="display: inline-grid; row-gap: .3em; font-size: clamp(20px, 2.3vw, 32px); margin: 0"><img src="../assets/maor-shitrit-name.png" alt="Maor Shitrit" style="display: block; height: 1em; width: auto"><svg aria-hidden="true" viewBox="0 0 990 22" preserveAspectRatio="none" style="display: block; width: 0; min-width: 100%; height: auto; overflow: visible"><text x="0" y="20" textLength="990" lengthAdjust="spacing" font-family="Montserrat, sans-serif" font-weight="500" font-size="22" fill="#D9D9DC">PRODUCER · SONGWRITER · MIXING ENGINEER</text></svg></h1></a>
 <nav class="topnav" aria-label="ניווט ראשי"><a href="./">עבודות</a><a class="cur" href="about.html">עליי</a><a class="br" href="studio.html" dir="ltr">B-RECORDS</a><a href="contact.html">צור קשר</a><a class="lang" href="../about.html">English</a></nav>
 <input type="checkbox" id="menu-toggle" class="menu-toggle"><label for="menu-toggle" class="burger" aria-label="תפריט"><span></span><span></span><span></span></label><div class="menu-overlay"><a href="./">עבודות</a><a href="about.html">עליי</a><a class="gold" href="studio.html" dir="ltr">B-RECORDS</a><a href="contact.html">צור קשר</a><a class="lang" href="../about.html">English</a></div>
 </header>
@@ -83,7 +89,7 @@ a:focus-visible,label:focus-visible,button:focus-visible,.flip-toggle:focus-visi
 
 <div class="band-foot" style="background: #131315">
 <footer style="max-width: 1280px; margin: 0 auto; padding: 32px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; font: 400 14px Heebo, sans-serif; color: #8A8A90">
-<span style="display: flex; align-items: center; gap: 16px"><img src="../assets/maor-shitrit-name.png" alt="Maor Shitrit" style="display: block; height: 12px; width: auto; opacity: .8"><span>© 2026</span></span>
+<span style="display: flex; align-items: center; gap: 16px"><svg class="foot-mark" viewBox="0 0 100 100" fill="none" aria-hidden="true"><circle cx="50" cy="50" r="46" stroke="#E2B25A" stroke-width="3.5"/><path d="M24 66 L37 34 L50 58 L63 34 L76 66" stroke="#F5F5F4" stroke-width="5.5"/><circle cx="50" cy="73" r="5" fill="#E2B25A"/></svg><img src="../assets/maor-shitrit-name.png" alt="Maor Shitrit" style="display: block; height: 12px; width: auto; opacity: .8"><span>© 2026</span></span>
 <a href="accessibility.html" style="color: #8A8A90; text-decoration: underline; text-underline-offset: 3px">הצהרת נגישות</a>
 <span lang="en">Prod. by Maor Shitrit</span>
 </footer>
